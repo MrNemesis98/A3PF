@@ -5,4 +5,6 @@ This repository is a branch of the original research repository. It provides a s
 
 The full research project includes additional processing materials and intermediate outputs that are not required to reproduce or understand the analyses reported here. Due to their substantial storage requirements, the source audio recordings and models joblib files are not included in this repository.
 
+For beeing able to follow the preprocessing worklow on a concrete example, a single audio excerpt was chosen to be presented in this repository, as explained in the README files of the respective folders for data preprocessing.
+
 Please have a look a the LICENSE before using this repository.

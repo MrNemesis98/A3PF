@@ -1,6 +1,7 @@
-Audiobook Chapters cover to much storage to be displayed here.
+Audiobook chapters cover to much storage to be displayed here.
+Accordingly this txt file serves as a gitkeep.
 
-Alternatively her is a list of all aduiobooks that are part of the test set:
+The following list presents the audiobooks (3) that are part of the validation set:
 
 - Kandyd, François-Marie Arouet (Voltaire  Wolter)
 - Muzyka w Herzenburgu, Tadeusz Borowski
